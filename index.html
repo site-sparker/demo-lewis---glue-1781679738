@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lewis & Glue | Premium Electrical Services | Petersfield</title>
+    <style>
+        :root {
+            --gold: #d4af37;
+            --dark: #0a0a0a;
+            --glass: rgba(255, 255, 255, 0.05);
+            --text: #e0e0e0;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', -apple-system, sans-serif; }
+        body { background-color: var(--dark); color: var(--text); line-height: 1.6; overflow-x: hidden; }
+
+        /* Watermarks */
+        .watermark { position: fixed; top: 40%; left: 10%; font-size: 8rem; color: rgba(255,255,255,0.02); pointer-events: none; z-index: 0; transform: rotate(-45deg); white-space: nowrap; }
+        .bottom-watermark { position: fixed; bottom: 20px; right: 20px; background: var(--gold); color: black; padding: 5px 15px; border-radius: 20px; font-weight: bold; z-index: 999; }
+        .top-banner { background: var(--gold); color: black; text-align: center; padding: 10px; font-weight: bold; font-size: 0.8rem; position: sticky; top: 0; z-index: 1000; }
+
+        section { padding: 80px 20px; max-width: 1200px; margin: auto; position: relative; z-index: 1; }
+
+        /* Hero */
+        .hero { height: 90vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+        h1 { font-size: 4rem; margin-bottom: 20px; background: linear-gradient(to right, #fff, var(--gold)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .cta-btn { background: var(--gold); color: black; padding: 15px 40px; border-radius: 50px; text-decoration: none; font-weight: bold; transition: 0.3s; }
+        .cta-btn:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(212,175,55,0.3); }
+
+        /* Trust Bar */
+        .trust-bar { display: flex; justify-content: space-around; background: var(--glass); backdrop-filter: blur(10px); padding: 30px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.1); margin-top: -100px; }
+
+        /* Features */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 50px; }
+        .card { background: var(--glass); padding: 40px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.1); }
+
+        /* Forms */
+        input, textarea { width: 100%; padding: 15px; margin: 10px 0; background: #1a1a1a; border: 1px solid #333; color: white; border-radius: 10px; }
+        .demo-note { color: var(--gold); font-size: 0.8rem; display: block; margin-top: -5px; margin-bottom: 10px; }
+
+        /* Footer */
+        footer { text-align: center; padding: 40px; border-top: 1px solid #333; color: #666; }
+    </style>
+</head>
+<body>
+
+<div class="top-banner">DEMO WEBSITE CREATED BY SITE SPARKER</div>
+<div class="watermark">SITE SPARKER DEMO</div>
+<div class="bottom-watermark">Preview Only</div>
+
+<section class="hero">
+    <h1>Precision Power.<br>Lewis & Glue Electrical.</h1>
+    <p>Premium electrical solutions for Petersfield homes and businesses.</p>
+    <br>
+    <a href="#" class="cta-btn" onclick="alert('Demo Website - Contact Hector Ulph to activate.')">Book Your Consultation</a>
+</section>
+
+<div class="trust-bar">
+    <div><strong>5.0 ★★★★★</strong><br>Google Rated</div>
+    <div><strong>Professional</strong><br>Certified Experts</div>
+    <div><strong>Reliable</strong><br>Local Trusted</div>
+</div>
+
+<section id="features">
+    <h2 style="text-align: center; margin-bottom: 40px;">Why Choose Lewis & Glue?</h2>
+    <div class="grid">
+        <div class="card"><h3>⚡ Speed</h3><p>Rapid response times across Petersfield.</p></div>
+        <div class="card"><h3>💎 Quality</h3><p>Premium components, lasting results.</p></div>
+        <div class="card"><h3>🤝 Friendly</h3><p>Transparent, polite, and clean service.</p></div>
+        <div class="card"><h3>🛡️ Safety</h3><p>Strict adherence to UK safety standards.</p></div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="card" style="max-width: 600px; margin: auto;">
+        <h2>Get In Touch</h2>
+        <p>Amey Industrial Estate, Petersfield</p>
+        <p>01730 264459</p>
+        <br>
+        <form onsubmit="return false">
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email">
+            <textarea placeholder="How can we help?"></textarea>
+            <span class="demo-note">This demo version is not active.</span>
+            <button class="cta-btn" style="border:none; width: 100%; cursor: pointer;" onclick="alert('Demo Website - Contact Hector Ulph to activate.')">Send Request</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>Lewis & Glue Electrical © 2024. All rights reserved.</p>
+    <p style="font-size: 0.7rem; margin-top: 10px;">Website preview created by Site Sparker. Contact us to activate.</p>
+</footer>
+
+</body>
+</html>
